@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# PyTorch
+*.pth
+*.pt
+checkpoints/
+
+# Data (privacy-sensitive)
+data/
+*.h5
+*.csv
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+*.png
+*.jpg
+*.jpeg
+confusion_matrix.png
+wandb/
+runs/
+
+# Environment
+venv/
+env/
+.venv/
+.env
+

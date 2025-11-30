@@ -51,7 +51,7 @@ def train_agent(agent_type, data_dir, output_dir, epochs=50, batch_size=32, lr=1
     train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True, num_workers=4)
     val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False, num_workers=4)
     
-    print(f"📊 Data Loaded: Train={{len(train_dataset)}}, Val={{len(val_dataset)}}")
+    print(f"📊 Data Loaded: Train={len(train_dataset)}, Val={len(val_dataset)}")
     print(f"   Classes: {train_dataset.classes}")
 
     # 2. Model Setup
@@ -110,7 +110,7 @@ def train_agent(agent_type, data_dir, output_dir, epochs=50, batch_size=32, lr=1
         val_epoch_loss = val_loss / len(val_dataset)
         val_epoch_acc = val_correct.double() / len(val_dataset)
         
-        print(f"Epoch {epoch+1}: Train Loss={{epoch_loss:.4f}} Acc={{epoch_acc:.4f}} | Val Loss={{val_epoch_loss:.4f}} Acc={{val_epoch_acc:.4f}}")
+        print(f"Epoch {epoch+1}: Train Loss={epoch_loss:.4f} Acc={epoch_acc:.4f} | Val Loss={val_epoch_loss:.4f} Acc={val_epoch_acc:.4f}")
         
         scheduler.step(val_epoch_acc)
         
